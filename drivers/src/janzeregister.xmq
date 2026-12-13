@@ -2,7 +2,7 @@
 // Janz eRegister water meter.
 // The meaning of the error flag bits is not yet known.
 driver {
-    name           = janzeregister
+    name           = external_janzeregister
     meter_type     = WaterMeter
     default_fields = name,id,status,total_m3,timestamp
     manufacturer   = Janz
